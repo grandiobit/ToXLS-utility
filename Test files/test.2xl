@@ -1,0 +1,35 @@
+ToXLS абв
+TITLE          Отчетная форма
+WORKBOOK       Отчетная форма
+HEADER         001-001 Год 2026 Отчетный период с  1 по 1
+HEADER         002-001 Дата формирования 14-01-2026
+
+FIELDS
+NPP            S Номер п/п
+DESC           S Описание строки
+SUM106         G Сумма 1
+SUM107         G Сумма 2
+SUM108         G Сумма 3
+SUM109         G Сумма 4
+SUM110         G Сумма 5
+SUM111         G Сумма 6
+SUMCORP        G Общая сумма
+ENDFIELDS
+FIELDGROUPS
+GROUP          001-009 NOGROUP
+ENDFIELDGROUPS
+OPTIONS
+FIELDAUTONUM   ON
+ENDOPTIONS
+DATA
+RECORD
+OPTION         BOLD           ON
+FIELD          NPP            1
+FIELD          DESC           Количества по заказам
+FIELD          SUM106                     0.00
+FIELD          SUM107                     0.00
+FIELD          SUM108                     0.00
+FIELD          SUM109                     0.00
+FIELD          SUM110                     0.00
+FIELD          SUMCORP                    0.00
+ENDOFRECORD

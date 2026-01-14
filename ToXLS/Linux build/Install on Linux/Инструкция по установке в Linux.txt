@@ -1,0 +1,20 @@
+﻿https://askubuntu.com/questions/90214/how-do-i-set-the-default-program
+
+Необходимо прописать зависимость от zlib и прописать установку libxlsxwriter вместе с toxls в RPM-пакете
+
+1. Создать MIME-Type для расширений .2xl 'application/toxls' (Определяет соответствие расширения - типу файла):
+	файл toxls.xml по пути '/usr/share/mime/packages/toxls.xml'
+
+2. Создать .desktop файл toxls.desktop (Определяет порядок определения в системе mime-типа файла и его обработку):
+	файл toxls.desktop по пути '/usr/share/applications/toxls.desktop'
+
+3. Выполнить консольную команду для добавления назначения desktop-файла для созданного MIME-Type:
+	## Для текущего пользователя:
+		sudo sed -i '2i application/toxls=toxls.desktop' ~/.local/share/applications/mimeapps.list
+	## Для всех пользователей:
+		sudo sed -i '2i application/toxls=toxls.desktop' /usr/share/applications/mimeapps.list
+
+4. Выполнить консольную команду для применения изменений в mimeapps.list
+	sudo update-mime-database /usr/share/mime
+
+Для создания rpm-пакета необходимо установить rpmdevtools

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Encoding=UTF-8
+Name=ToXLS
+GenericName=ToXLS
+Comment=Converter for ERP LN Excel report files
+Exec=$HOME/Programs/to_xls %F
+Icon=$HOME/Programs/Icons/to_xls_logo.png
+Terminal=false
+Type=Application
+Categories=Converters;
+MimeType=application/toxls;
